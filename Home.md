@@ -1,0 +1,3 @@
+Welcome to the neon-arc wiki!
+
+Start with a plane that uses a shader for its material. Create a vertex and fragment shader that will be imported into the script. Use the modelPosition from the vertex as a varying to import it into the fragment shader. The y axis of the modelPosition is then used in the gl_FragColor. In order to provide the animated movement of the color fill, time was also included with the modelPosition so the color changes progressively on the y-axis with time.
